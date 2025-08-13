@@ -1,0 +1,90 @@
+/* Archivo: SRC/MAIN/webapp/css/publicaciones.css - Colores Fundación AiKoi */
+
+/* Variables de colores de la fundación */
+:root {
+    --color-primary: #ff6b35;        /* Naranja principal */
+    --color-secondary: #ff9a8b;      /* Color carnita/salmón */
+    --color-accent: #2d6a4f;         /* Verde para títulos */
+    --color-light: #fff5f2;          /* Fondo claro naranja */
+    --color-dark: #d4380d;           /* Naranja oscuro */
+}
+
+.publicaciones-page .page-main-title {
+    text-align: center;
+    color: var(--color-accent);
+}
+
+.publicaciones-page .page-intro {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 40px auto;
+    font-size: 1.1em;
+    color: #555;
+    background-color: var(--color-light);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.social-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.social-card {
+    border: 2px solid var(--color-secondary);
+    border-radius: 15px;
+    box-shadow: 0 4px 18px rgba(255, 107, 53, 0.15);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden; /* para que el borde redondeado afecte a todo */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.social-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(255, 107, 53, 0.25);
+}
+
+.social-icon-placeholder {
+    background-color: var(--color-primary); /* Color naranja principal */
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.social-card-content {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1; /* Para que ocupe el espacio y el botón se vaya abajo */
+}
+
+.social-card-content h2 {
+    margin-top: 0;
+}
+
+.social-card-content p {
+    flex-grow: 1; /* Empuja el botón hacia abajo */
+    margin-bottom: 20px;
+}
+
+.social-button {
+    display: inline-block;
+    background-color: #007bff;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: bold;
+    transition: background-color 0.3s;
+    align-self: flex-start; /* Alinea el botón a la izquierda */
+}
+
+.social-button:hover {
+    background-color: #0056b3;
+}

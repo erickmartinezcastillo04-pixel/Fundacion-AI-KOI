@@ -1,0 +1,256 @@
+/* css/productos-servicios.css - Colores Fundación AiKoi */
+
+/* Variables de colores de la fundación */
+:root {
+    --color-primary: #ff6b35;        /* Naranja principal */
+    --color-secondary: #ff9a8b;      /* Color carnita/salmón */
+    --color-accent: #2d6a4f;         /* Verde para títulos */
+    --color-light: #fff5f2;          /* Fondo claro naranja */
+    --color-dark: #d4380d;           /* Naranja oscuro */
+}
+
+.ps-page .page-main-title {
+    text-align: center;
+    font-size: 2em;
+    color: var(--color-accent);
+    margin-bottom: 30px;
+}
+
+.ps-intro-section {
+    display: flex;
+    flex-wrap: wrap-reverse; /* Imagen puede ir arriba en pantallas pequeñas */
+    gap: 30px;
+    margin-bottom: 40px;
+    align-items: center;
+    background-color: var(--color-light);
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.ps-description {
+    flex: 3;
+    min-width: 300px;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+.ps-image-main {
+    flex: 2;
+    min-width: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.ps-categories-nav {
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+.ps-categories-nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; /* Centra los botones */
+    gap: 15px; /* Espacio entre botones */
+}
+
+.ps-category-button {
+    display: block; /* O inline-block si prefieres que se ajusten al texto */
+    background-color: var(--color-primary); /* Naranja principal */
+    color: white;
+    padding: 15px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 1em;
+    text-align: center;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    min-width: 220px; /* Ancho mínimo para que se vean bien */
+}
+
+.ps-category-button:hover {
+    background-color: var(--color-dark); /* Naranja más oscuro */
+    transform: translateY(-2px); /* Efecto ligero al pasar el mouse */
+}
+
+/* Estilos para la página de servicios */
+.ps-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: center;
+    margin: 40px 0;
+}
+
+.ps-card {
+    max-width: 320px;
+    text-align: center;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 4px 18px rgba(255, 107, 53, 0.15);
+    padding: 25px;
+    border: 2px solid var(--color-light);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.ps-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(255, 107, 53, 0.25);
+}
+
+.ps-card img {
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+.ps-card h3 {
+    color: #764ba2;
+    font-size: 1.2em;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.ps-card p {
+    color: #5a6c7d;
+    font-size: 1em;
+}
+
+/* Estilos para las subpáginas de Productos y Servicios (similar a quienes-somos) */
+.ps-subpage .subpage-title {
+    text-align: center;
+    font-size: 1.8em;
+    color: #333;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+.ps-item-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center; /* Centra los items */
+}
+
+.ps-item {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    text-align: center;
+    width: calc(50% - 20px); /* Dos columnas, ajusta el gap */
+    max-width: 350px; /* Ancho máximo por item */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+.ps-item.full-width { /* Para items que ocupan todo el ancho como inclusion laboral */
+    width: 100%;
+    max-width: 700px; /* Un ancho máximo para contenido de texto */
+    text-align: left;
+    display: flex; /* Para layout interno si es necesario */
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+}
+.ps-item.full-width .ps-item-text {
+    flex: 2;
+}
+.ps-item.full-width .ps-item-image-placeholder {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.ps-item h4 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #007bff;
+}
+
+.ps-item p { /* Para descripciones cortas dentro del item */
+    font-size: 0.95em;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.ps-item .image-placeholder { /* Placeholder dentro de un item */
+    height: 150px; /* Altura estándar para imágenes de items */
+    margin-top: 10px;
+    width: 100%; /* Que ocupe el ancho del item */
+}
+.ps-item.full-width .ps-item-image-placeholder .image-placeholder { /* Ajuste para imagen en item full-width */
+    height: 200px;
+    max-width: 300px;
+}
+
+.ps-back-link { /* Similar al de quienes-somos */
+    text-align: center;
+    margin-top: 30px;
+}
+.ps-button-secondary { /* Similar al de quienes-somos */
+    display: inline-block;
+    background-color: #6c757d; 
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 1em;
+    transition: background-color 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+.ps-button-secondary:hover {
+    background-color: #5a6268;
+}
+
+/* Media queries para responsividad de items */
+@media (max-width: 768px) {
+    .ps-item {
+        width: calc(100% - 20px); /* Una columna en móviles */
+        max-width: 400px; /* Ajustar si es necesario */
+    }
+    .ps-intro-section {
+        flex-direction: column-reverse; /* Imagen arriba del texto */
+    }
+    .ps-description, .ps-image-main {
+        flex: none;
+        width: 100%;
+        max-width: 500px; /* O ajusta según tu contenido */
+    }
+    .ps-image-main {
+        margin-bottom: 20px;
+    }
+    .ps-image-main .image-placeholder{
+        width: 100% !important;
+        max-width: 350px;
+    }
+}
+
+/* Estilos para placeholders de imágenes */
+.image-placeholder {
+    width: 350px;
+    height: 250px;
+    border: 2px dashed #ccc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-color: #f0f0f0;
+    margin: 0 auto;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+/* Para hacerlo responsive */
+@media (max-width: 768px) {
+    .image-placeholder {
+        width: 100%;
+        max-width: 350px;
+        height: auto;
+        aspect-ratio: 7/5;
+    }
+}

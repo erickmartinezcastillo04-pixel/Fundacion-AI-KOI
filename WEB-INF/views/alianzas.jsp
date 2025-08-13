@@ -1,0 +1,1 @@
+            border-radius: var(--border-radius-xl);

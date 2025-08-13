@@ -1,0 +1,136 @@
+/* Estilos específicos para login.css - Colores Fundación AiKoi */
+
+/* Variables de colores de la fundación */
+:root {
+    --color-primary: #ff6b35;        /* Naranja principal */
+    --color-secondary: #ff9a8b;      /* Color carnita/salmón */
+    --color-accent: #2d6a4f;         /* Verde para títulos */
+    --color-light: #fff5f2;          /* Fondo claro naranja */
+    --color-dark: #d4380d;           /* Naranja oscuro */
+}
+
+body.login-page-body { /* Aplicar una clase específica al body en login.jsp si es necesario para evitar conflictos */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, var(--color-light) 0%, #fff 100%);
+    font-family: Arial, sans-serif; /* Ya definido en style.css, pero por si acaso */
+}
+
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 20px;
+}
+
+.login-box {
+    background-color: #fff; /* El cuadro de login parece ser blanco */
+    padding: 30px 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(255, 107, 53, 0.2);
+    text-align: center;
+    width: 100%;
+    max-width: 400px; /* Ancho máximo del cuadro de login */
+    border: 2px solid var(--color-secondary);
+}
+
+.login-logo-placeholder {
+    width: 150px; /* Ancho del placeholder del logo, ajusta según el diseño */
+    height: 100px; /* Alto del placeholder del logo, ajusta según el diseño */
+    background: linear-gradient(135deg, var(--color-secondary) 0%, var(--color-primary) 100%);
+    border: 2px solid var(--color-primary);
+    margin: 0 auto 20px auto; /* Centrar y dar espacio inferior */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.login-logo-placeholder p {
+    color: white;
+    font-size: 0.9em;
+    font-weight: bold;
+}
+
+.login-box h1 {
+    font-size: 1.8em; /* Tamaño del título "Iniciar sección" */
+    margin-bottom: 25px;
+    color: var(--color-accent);
+}
+
+.form-group {
+    margin-bottom: 20px;
+    text-align: left; /* Alineación del label a la izquierda */
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #555;
+}
+
+.form-group input[type="email"],
+.form-group input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-sizing: border-box; /* Para que el padding no afecte el ancho total */
+    font-size: 1em;
+}
+
+.btn-ingresar {
+    background-color: #5cb85c; /* Color verde similar al del PDF [cite: 1] */
+    color: white;
+    padding: 12px 0; /* Padding vertical, el ancho será 100% */
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: bold;
+    text-transform: uppercase; /* Para que coincida con "ingresar" en minúsculas pero con estilo de botón */
+    width: 100%; /* El botón ocupa todo el ancho */
+    margin-top: 10px; /* Espacio antes del botón */
+    transition: background-color 0.3s ease;
+}
+
+.btn-ingresar:hover {
+    background-color: #4cae4c; /* Un verde un poco más oscuro para el hover */
+}
+
+.login-links {
+    margin-top: 25px;
+    font-size: 0.9em;
+}
+
+.login-links a {
+    color: #666; /* Color de los enlaces, ajusta si es necesario */
+    text-decoration: none;
+    margin: 0 8px; /* Espaciado entre enlaces */
+    transition: color 0.3s ease;
+}
+
+.login-links a:hover {
+    color: #007bff; /* Color al pasar el mouse */
+    text-decoration: underline;
+}
+
+.error-message {
+    color: red;
+    margin-top: 15px;
+    font-size: 0.9em;
+}
+.success-message {
+    color: green;
+    margin-top: 15px;
+    font-size: 0.9em;
+}
+
+/* Ajustes para que funcione con tu .site-wrapper si decides anidarlo,
+   aunque para una página de login a menudo se usa un layout más simple.
+   Si tu body ya es flex por style.css, `body.login-page-body` ayudará a sobreescribir. */

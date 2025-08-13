@@ -1,0 +1,226 @@
+/* --- Variables de Colores Fundación AiKoi --- */
+:root {
+    --color-primary: #ff6b35;        /* Naranja principal */
+    --color-secondary: #ff9a8b;      /* Color carnita/salmón */
+    --color-accent: #ff6b35;         /* Naranja para títulos */
+    --color-light: #fff5f2;          /* Fondo claro naranja */
+    --color-dark: #d4380d;           /* Naranja oscuro */
+    --color-text: #333;              /* Texto principal */
+    --color-text-light: #666;        /* Texto secundario */
+    --color-white: #ffffff;
+    --color-shadow: rgba(255, 107, 53, 0.1);
+}
+
+/* --- General Styles --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    color: var(--color-text);
+    background-color: #fdfdfd;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.main-content {
+    flex-grow: 1;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* --- Header --- */
+.main-header {
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.logo-container a {
+    text-decoration: none;
+    color: #333;
+    font-size: 1.8em;
+    font-weight: bold;
+}
+
+.logo-container .ac {
+    color: var(--color-primary);
+}
+
+.main-nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+
+.main-nav li {
+    margin-left: 25px;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: #555;
+    font-weight: 500;
+    padding-bottom: 5px;
+    border-bottom: 2px solid transparent;
+    transition: color 0.3s, border-bottom-color 0.3s;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    color: var(--color-primary);
+    border-bottom-color: var(--color-primary);
+}
+
+.btn {
+    padding: 10px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    color: #fff;
+    background-color: var(--color-primary);
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn:hover {
+    background-color: var(--color-dark);
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: var(--color-primary);
+    border: 2px solid var(--color-primary);
+}
+
+.btn-secondary:hover {
+    background-color: var(--color-primary);
+    color: white;
+}
+
+/* --- Footer --- */
+.main-footer {
+    background-color: #222;
+    color: #eee;
+    padding: 40px 20px;
+}
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+.footer-section {
+    flex: 1;
+    min-width: 200px;
+}
+.footer-section h4 {
+    color: var(--color-secondary);
+    margin-bottom: 15px;
+}
+.footer-links li {
+    list-style: none;
+    margin-bottom: 10px;
+}
+.footer-links a {
+    color: #ccc;
+    text-decoration: none;
+}
+.footer-bottom {
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #444;
+}
+
+/* --- Hero Section (Home Page) --- */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(135deg, var(--color-light) 0%, #fff 100%);
+    border-bottom: 3px solid var(--color-secondary);
+}
+.hero h1 {
+    font-size: 3.5em;
+    margin-bottom: 10px;
+    color: var(--color-accent);
+}
+.hero p {
+    font-size: 1.2em;
+    max-width: 600px;
+    margin: 0 auto 30px auto;
+    color: var(--color-text-light);
+}
+.hero .btn {
+    margin: 0 10px;
+}
+
+/* --- Contact Page Styles --- */
+.contact-container {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.contact-info-col, .contact-form-col {
+    flex: 1;
+    min-width: 300px;
+}
+
+.contact-form-col form input,
+.contact-form-col form textarea,
+.contact-form-col form select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 2px solid var(--color-secondary);
+    border-radius: 8px;
+    transition: border-color 0.3s ease;
+}
+
+.contact-form-col form input:focus,
+.contact-form-col form textarea:focus,
+.contact-form-col form select:focus {
+    outline: none;
+    border-color: var(--color-primary);
+}
+
+.contact-form-col form button {
+    width: 100%;
+    padding: 15px;
+    background-color: var(--color-primary);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.1em;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.contact-form-col form button:hover {
+    background-color: var(--color-dark);
+    transform: translateY(-2px);
+}
+
+.contact-map-col {
+    flex: 1;
+    min-width: 300px;
+}

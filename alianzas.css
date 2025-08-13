@@ -1,0 +1,443 @@
+/* General Styles - Colores Fundación AiKoi */
+
+/* Variables de colores de la fundación */
+:root {
+    --color-primary: #ff6b35;        /* Naranja principal */
+    --color-secondary: #ff9a8b;      /* Color carnita/salmón */
+    --color-accent: #2d6a4f;         /* Verde para títulos */
+    --color-light: #fff5f2;          /* Fondo claro naranja */
+    --color-dark: #d4380d;           /* Naranja oscuro */
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--color-light);
+    color: #333;
+}
+
+.page-title {
+    text-align: center;
+    font-size: 2.5em;
+    margin-bottom: 40px;
+    color: var(--color-accent);
+}
+
+/* Alliance Section */
+.alliance-info {
+    max-width: 1000px;
+    margin: 0 auto 60px auto;
+    padding: 40px 20px;
+}
+
+.info-section {
+    background: #fff;
+    padding: 40px;
+    margin-bottom: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(255, 107, 53, 0.15);
+    border-left: 5px solid var(--color-primary);
+}
+
+.info-section h2 {
+    color: var(--color-accent);
+    font-size: 1.8em;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.info-section p {
+    color: #5a6c7d;
+    font-size: 1.1em;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.info-section ul {
+    color: #5a6c7d;
+    font-size: 1.1em;
+    line-height: 1.7;
+    padding-left: 20px;
+}
+
+.info-section li {
+    margin-bottom: 8px;
+}
+
+/* Buttons */
+.cta-section {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.cta-button {
+    display: inline-block;
+    background: linear-gradient(135deg, #83eb57 0%, #5bbd2a 100%);
+    color: white;
+    padding: 15px 30px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1em;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 25px rgba(131, 235, 87, 0.18);
+}
+
+.cta-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 35px rgba(131, 235, 87, 0.28);
+    text-decoration: none;
+    color: white;
+}
+
+/* Donation Button */
+.donation-button {
+    display: inline-block;
+    background: linear-gradient(135deg, #83eb57 0%, #5bbd2a 100%);
+    color: white;
+    padding: 15px 30px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.2em;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 25px rgba(131, 235, 87, 0.18);
+    margin-top: 20px;
+}
+
+.donation-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 35px rgba(131, 235, 87, 0.28);
+    text-decoration: none;
+    color: white;
+}
+
+/* Carousel Section */
+.carousel-section {
+    margin: 60px 0;
+    text-align: center;
+    background: linear-gradient(135deg, #eaffea 0%, #f8fff8 100%);
+    padding: 60px 20px;
+    border-radius: 20px;
+}
+
+.carousel-section h2 {
+    margin-bottom: 15px;
+    color: #2c3e50;
+    font-size: 2.5em;
+    font-weight: 700;
+    background: linear-gradient(135deg, #83eb57 0%, #5bbd2a 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.carousel-description {
+    margin-bottom: 40px;
+    color: #6c757d;
+    font-size: 1.2em;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.carousel-container {
+    position: relative;
+    max-width: 900px;
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+    transform: translateZ(0); /* Arregla problemas de rendering */
+    transition: transform 0.3s ease;
+}
+
+.carousel-container:hover {
+    transform: scale(1.01) translateZ(0);
+}
+
+.carousel {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+    background: #000; /* Fondo negro para evitar parpadeos */
+}
+
+.carousel-slides {
+    display: flex;
+    transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    height: 100%;
+    will-change: transform; /* Mejora el rendimiento */
+}
+
+.carousel-slide {
+    min-width: 100%;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+    flex-shrink: 0; /* Evita que las slides se compriman */
+}
+
+.carousel-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    transition: transform 0.6s ease;
+    backface-visibility: hidden; /* Mejor rendering */
+}
+
+.carousel-slide:hover img {
+    transform: scale(1.03);
+}
+
+.slide-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+    color: white;
+    padding: 40px 30px 30px;
+    transform: translateY(20px);
+    opacity: 0;
+    transition: all 0.4s ease;
+}
+
+.carousel-slide:hover .slide-overlay {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.slide-overlay h3 {
+    font-size: 1.8em;
+    margin-bottom: 10px;
+    font-weight: 600;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.slide-overlay p {
+    font-size: 1.1em;
+    margin: 0;
+    opacity: 0.9;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+/* Controles del carrusel mejorados */
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255, 255, 255, 0.95);
+    color: #333;
+    border: none;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    z-index: 10;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    backdrop-filter: blur(10px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.carousel-btn:hover {
+    background: rgba(255, 255, 255, 1);
+    transform: translateY(-50%) scale(1.1);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
+}
+
+.carousel-btn.prev {
+    left: 25px;
+}
+
+.carousel-btn.next {
+    right: 25px;
+}
+
+.carousel-btn svg {
+    width: 24px;
+    height: 24px;
+}
+
+/* Indicadores del carrusel mejorados */
+.carousel-indicators {
+    position: absolute;
+    bottom: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 12px;
+    z-index: 10;
+}
+
+.carousel-indicator {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.6);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: none;
+    backdrop-filter: blur(5px);
+}
+
+.carousel-indicator.active {
+    background: #fff;
+    transform: scale(1.3);
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.8);
+}
+
+.carousel-indicator:hover {
+    background: rgba(255, 255, 255, 0.9);
+    transform: scale(1.2);
+}
+
+/* Progreso visual */
+.carousel-progress {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+    transition: width 0.3s ease;
+    z-index: 11;
+}
+
+/* Responsive design para el carrusel */
+@media (max-width: 768px) {
+    .alliance-info {
+        padding: 20px 15px;
+    }
+    
+    .info-section {
+        padding: 25px 20px;
+        margin-bottom: 20px;
+    }
+    
+    .info-section h2 {
+        font-size: 1.5em;
+    }
+    
+    .info-section p,
+    .info-section ul {
+        font-size: 1em;
+    }
+    
+    .carousel-section {
+        margin: 40px 0;
+        padding: 40px 15px;
+    }
+    
+    .carousel-section h2 {
+        font-size: 2em;
+    }
+    
+    .carousel-description {
+        font-size: 1em;
+        margin-bottom: 30px;
+    }
+    
+    .carousel-container {
+        max-width: 95%;
+        margin: 0 auto;
+        border-radius: 15px;
+        transform: none;
+    }
+    
+    .carousel-container:hover {
+        transform: scale(1.005);
+    }
+    
+    .carousel {
+        height: 350px;
+    }
+    
+    .carousel-btn {
+        width: 50px;
+        height: 50px;
+    }
+    
+    .carousel-btn.prev {
+        left: 15px;
+    }
+    
+    .carousel-btn.next {
+        right: 15px;
+    }
+    
+    .carousel-indicators {
+        bottom: 20px;
+        gap: 10px;
+    }
+    
+    .carousel-indicator {
+        width: 12px;
+        height: 12px;
+    }
+    
+    .slide-overlay {
+        padding: 25px 20px 20px;
+    }
+    
+    .slide-overlay h3 {
+        font-size: 1.4em;
+        margin-bottom: 8px;
+    }
+    
+    .slide-overlay p {
+        font-size: 1em;
+    }
+}
+
+@media (max-width: 480px) {
+    .page-title {
+        font-size: 2em;
+    }
+    
+    .info-section {
+        padding: 20px 15px;
+    }
+    
+    .info-section h2 {
+        font-size: 1.3em;
+    }
+    
+    .donation-button {
+        padding: 12px 25px;
+        font-size: 1em;
+    }
+    
+    .carousel-section h2 {
+        font-size: 1.8em;
+    }
+    
+    .carousel {
+        height: 280px;
+    }
+    
+    .carousel-btn {
+        width: 45px;
+        height: 45px;
+    }
+    
+    .carousel-btn svg {
+        width: 20px;
+        height: 20px;
+    }
+    
+    .slide-overlay h3 {
+        font-size: 1.2em;
+    }
+    
+    .slide-overlay p {
+        font-size: 0.9em;
+    }
+}

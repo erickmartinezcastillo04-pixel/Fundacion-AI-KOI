@@ -1,0 +1,73 @@
+/* Estilos para la página de inicio */
+
+/* Variables de colores de la fundación */
+:root {
+    --color-primary: #ff6b35;        /* Naranja principal */
+    --color-secondary: #ff9a8b;      /* Color carnita/salmón */
+    --color-accent: #2d6a4f;         /* Verde para títulos */
+    --color-light: #fff5f2;          /* Fondo claro naranja */
+    --color-dark: #d4380d;           /* Naranja oscuro */
+}
+
+.hero {
+    position: relative;
+}
+
+.hero video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+.hero div {
+    position: relative;
+    z-index: 1;
+}
+
+.impact-section {
+    padding: 60px 0;
+    background-color: var(--color-light);
+}
+
+.impact-section .container {
+    max-width: 1200px;
+}
+
+.impact-section h2 {
+    font-size: 2.5em;
+    text-align: center;
+    margin-bottom: 30px;
+    color: var(--color-accent);
+}
+
+.impact-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.impact-item {
+    text-align: center;
+    font-size: 1.5em;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(255, 107, 53, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.impact-item:hover {
+    transform: translateY(-5px);
+}
+
+.impact-item span {
+    font-size: 2.5em;
+    font-weight: bold;
+    color: var(--color-primary);
+    display: block;
+    margin-bottom: 10px;
+}

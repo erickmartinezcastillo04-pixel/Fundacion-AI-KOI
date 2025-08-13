@@ -1,0 +1,38 @@
+/* Variables de colores de la fundación */
+:root {
+    --color-primary: #ff6b35;        /* Naranja principal */
+    --color-secondary: #ff9a8b;      /* Color carnita/salmón */
+    --color-accent: #2d6a4f;         /* Verde para títulos */
+    --color-light: #fff5f2;          /* Fondo claro naranja */
+    --color-dark: #d4380d;           /* Naranja oscuro */
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, var(--color-light) 0%, #fff 100%);
+}
+
+h1 {
+    color: var(--color-accent);
+    text-align: center;
+    margin-top: 20px;
+    font-size: 2.2em;
+}
+
+.mision-vision-container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(255, 107, 53, 0.15);
+    border: 2px solid var(--color-secondary);
+}
+
+.mision-vision-container p {
+    line-height: 1.8;
+    color: #555;
+    font-size: 1.1em;
+}
